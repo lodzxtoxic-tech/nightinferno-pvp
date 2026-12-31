@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "dev.nightinferno.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ParticleMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

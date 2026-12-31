@@ -1,0 +1,11 @@
+{
+  "key.category.nightinferno.main": "NIGHT INFERNO",
+  "key.nightinferno.menu": "Open main menu",
+  "key.nightinferno.fps": "Cycle FPS profile",
+  "key.nightinferno.target": "Toggle Target HUD",
+  "key.nightinferno.hud": "Toggle PvP HUD",
+  "key.nightinferno.keys": "Toggle keystrokes",
+  "key.nightinferno.minimal": "Toggle minimal HUD",
+  "key.nightinferno.zoom": "Zoom (hold)",
+  "key.nightinferno.highlight": "Toggle player highlight"
+}

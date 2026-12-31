@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "nightinferno",
+  "version": "2.1.0",
+  "name": "NIGHT INFERNO PvP Client",
+  "description": "Client-side PvP HUD, target health, hit feedback and video setting profiles.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.nightinferno.NightInferno"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "nightinferno.mixins.json"
+  ]
+}
